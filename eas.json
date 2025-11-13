@@ -1,0 +1,36 @@
+{
+  "cli": {
+    "version": ">= 12.8.0",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal"
+    },
+    "preview": {
+      "distribution": "internal",
+      "env": {
+        "EXPO_PUBLIC_API_URL": "https://express-nasan-si-teacher.onrender.com/api",
+        "EXPO_PUBLIC_SOCKET_URL": "https://express-nasan-si-teacher.onrender.com",
+        "EXPO_PUBLIC_EAS_PROJECT_ID": "04124d69-aea8-4563-8380-f76d4cd5ace3",
+        "NODE_ENV": "production"
+      }
+    },
+    "production": {
+      "distribution": "store",
+      "android": {
+        "buildType": "apk"
+      },
+      "env": {
+        "EXPO_PUBLIC_API_URL": "https://express-nasan-si-teacher.onrender.com/api",
+        "EXPO_PUBLIC_SOCKET_URL": "https://express-nasan-si-teacher.onrender.com",
+        "EXPO_PUBLIC_EAS_PROJECT_ID": "04124d69-aea8-4563-8380-f76d4cd5ace3",
+        "NODE_ENV": "production"
+      }
+    }
+  },
+  "submit": {
+    "production": {}
+  }
+}
